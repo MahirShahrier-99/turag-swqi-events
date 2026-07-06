@@ -51,7 +51,7 @@ The notebook runs top to bottom with no manual steps and regenerates the figure 
 
 ## Data
 
-Water-quality monitoring records for 17 stations along the Turag River, 2011–2023. The record is not continuous: 97 of 156 calendar months are observed, and 2016 and 2018 are absent. Section 10 of the notebook states the limitations this imposes. Data source: Department of Environment, Bangladesh.
+Water-quality monitoring records for 17 stations along the Turag River, 2011–2023. The record is not continuous: 97 of 156 calendar months are observed, with 2016 and 2018 missing. Section 10 of the notebook states the limitations this imposes. Data source: Department of Environment, Bangladesh. Data will be made available upon request. 
 
 ## Honest scope
 
