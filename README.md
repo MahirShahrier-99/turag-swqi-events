@@ -77,4 +77,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Contact
 
-Mahir Shahrier · mahirshahrier27@gmail.com · [Website](https://mahirshahrier.netlify.app) · [Google Scholar](https://scholar.google.com) · [ORCID](https://orcid.org)
+Mahir Shahrier · mahirshahrier27@gmail.com · [Website](https://mahirshahrier-99.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kepgEeQAAAAJ) · [ORCID](https://orcid.org/0000-0002-9742-3688)
